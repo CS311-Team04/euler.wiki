@@ -1,1 +1,2 @@
-- Sprint 1: SM = MELLAL Ziyad, PO = 
+- Sprint 1: SM = MELLAL Ziyad, PO = FARHAT Marc
+- Sprint 2: SM = HAFIZ Moncef, PO = MELLAL Ziyad 
