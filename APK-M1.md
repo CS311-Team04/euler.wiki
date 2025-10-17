@@ -1,0 +1,1 @@
+https://github.com/CS311-Team04/euler/blob/M1-workflow-apk/.github/workflows/app-debug.apk
