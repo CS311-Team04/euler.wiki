@@ -1,5 +1,4 @@
-## Epic 1 : As an EPFL student, I want to use Voice Mode to interact with Euler hands-free, so that I can speak naturally and still send and receive messages.
-
+## Epic 1 : VOICE MODE
 ### User Stories : 
 
 - As an EPFL student, I want the application to convert what I say into text so that I do not need to type my question manually.
@@ -17,7 +16,7 @@
 - Write UI tests for transcription flow, icon switch, and TTS playback.
 
 
-## Epic 2 : As an EPFL student, I want a clear and intuitive chat interface, so that I can easily read my messages, understand Euler's responses, and interact smoothly with the assistant.
+## Epic 2 : CHAT NTERFACE
 
 ### Description : 
 Provide the essential chat experience where an EPFL student can send messages, see assistant replies, and interact with a clear and readable UI.
@@ -35,7 +34,7 @@ Provide the essential chat experience where an EPFL student can send messages, s
 - Ensure chat state persists during navigation or configuration changes.
 - Add tests for UI rendering, prompts scrolling, and message flow.
 
-## Epic 3 : As an EPFL student, I want Euler to save and restore my conversations, so that I can reopen past discussions and continue where I left off.
+## Epic 3 : Conversation Persistence 
 
 ### User Stories
 - As an EPFL student, I want my previous chat messages to be stored securely so that I can return to my past questions without re-asking everything.
