@@ -17,3 +17,7 @@
 - If still blocked → Scrum Master decides temporary resolution.
 - Final decision logged in Wiki with link to PR/issue.
 
+4. Tasks priority : 
+- P2 : High importance 
+- P1 : Medium importance
+- P0 :Low importance
