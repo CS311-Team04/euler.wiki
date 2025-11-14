@@ -1,38 +1,37 @@
-## EPIC 1 : Voice Mode
+## Epic 1 – As an EPFL student, I want to use Voice Mode to interact with Euler hands-free, so that I can speak naturally and still send and receive messages.
 
-### Description
-Implement a hands-free interaction mode allowing users to record voice input, convert it to text, send it to the assistant, and optionally listen to the assistant’s response.
+### User Stories : 
 
-### User Stories
-- As an EPFL student, I want to convert what I say into text so I do not need to type manually.
-- As a user, I want the chat input to show a microphone icon when empty and a send icon when typing.
-- As an EPFL student, I want to speak to the assistant and hear its responses for a hands-free experience.
-- As a user, I want to listen to the assistant’s responses through Text-To-Speech.
+- As an EPFL student, I want the application to convert what I say into text so that I do not need to type my question manually.
+- As an EPFL student, I want the input field to show a microphone icon when empty and a send icon when typing, so I clearly understand the available action.
+- As an EPFL student, I want to speak to Euler and hear its response so I can use the app hands-free while walking or studying.
 
-### Tasks
-- Integrate Android Speech-to-Text API.
-- Implement voice recording UI and state management.
-- Display transcription in the text input field.
-- Send transcribed text to backend through existing message pipeline.
-- Integrate Android Text-To-Speech module.
-- Add microphone/send icon toggle in the chat input.
-- Write tests for STT/TTS behavior and UI transitions.
+### Tasks : 
+
+- Integrate Android Speech-to-Text and handle transcription results.
+- Implement microphone button logic (start, stop, and error states).
+- Display the transcribed text inside the input field before sending.
+- Connect STT output to the existing “send message” pipeline.
+- Integrate Android Text-To-Speech for reading assistant responses aloud.
+- Add UI toggle between microphone icon and send icon in the input bar.
+- Write UI tests for transcription flow, icon switch, and TTS playback.
 
 
-## EPIC 2 : Chat Core
+## EPIC 2 : As an EPFL student, I want a clear and intuitive chat interface, so that I can easily read my messages, understand Euler's responses, and interact smoothly with the assistant.
 
-## Description
-Provide the main chat experience, including message sending, rendering user and assistant messages, and improving readability and usability of the conversation screen.
+### Description : 
+Provide the essential chat experience where an EPFL student can send messages, see assistant replies, and interact with a clear and readable UI.
 
-### User Stories
-- As a user, I want my messages and the assistant’s messages to have distinct visual styles.
-- As a user, I want the chat screen to clearly show both my messages and the assistant’s.
-- As a user, I want to see a horizontally scrollable list of suggested prompts to send quick questions.
+### User Stories :
+- As an EPFL student, I want my messages and the assistant’s messages to have different visual styles so that I can clearly follow the conversation.
+- As an EPFL student, I want to clearly see both my messages and the assistant’s messages in the chat.
+- As an EPFL student, I want to see a horizontally scrollable list of suggested prompts so I can quickly send common questions.
 
-### Tasks
-- Implement message rendering with separate visual styles.
-- Build the chat message list with stable scrolling behavior.
-- Add suggested prompts (horizontally scrollable) above input.
-- Handle message submission and assistant response display.
-- Ensure chat state persists when navigating the app.
-- Write tests for rendering, scrolling, and message flow.
+### Tasks :
+- Implement distinct UI styling for user messages and assistant messages.
+- Build the chat screen with proper message rendering and spacing.
+- Add suggested prompts above the input field with horizontal scrolling.
+- Implement message-sending flow and assistant-response rendering.
+- Ensure chat state persists during navigation or configuration changes.
+- Add tests for UI rendering, prompts scrolling, and message flow.
+
