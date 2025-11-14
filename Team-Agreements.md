@@ -20,4 +20,4 @@
 4. Tasks priority : 
 - P0 : High importance 
 - P1 : Medium importance
-- P2 :Low importance
+- P2 : Low importance
