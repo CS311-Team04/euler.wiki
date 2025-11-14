@@ -17,7 +17,7 @@
 - Write UI tests for transcription flow, icon switch, and TTS playback.
 
 
-## EPIC 2 : As an EPFL student, I want a clear and intuitive chat interface, so that I can easily read my messages, understand Euler's responses, and interact smoothly with the assistant.
+## Epic 2 : As an EPFL student, I want a clear and intuitive chat interface, so that I can easily read my messages, understand Euler's responses, and interact smoothly with the assistant.
 
 ### Description : 
 Provide the essential chat experience where an EPFL student can send messages, see assistant replies, and interact with a clear and readable UI.
