@@ -18,6 +18,6 @@
 - Final decision logged in Wiki with link to PR/issue.
 
 4. Tasks priority : 
-- P2 : High importance 
+- P0 : High importance 
 - P1 : Medium importance
-- P0 :Low importance
+- P2 :Low importance
