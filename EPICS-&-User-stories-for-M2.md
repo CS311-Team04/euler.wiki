@@ -35,3 +35,18 @@ Provide the essential chat experience where an EPFL student can send messages, s
 - Ensure chat state persists during navigation or configuration changes.
 - Add tests for UI rendering, prompts scrolling, and message flow.
 
+## Epic 3 : As an EPFL student, I want Euler to save and restore my conversations, so that I can reopen past discussions and continue where I left off.
+
+### User Stories
+- As an EPFL student, I want my previous chat messages to be stored securely so that I can return to my past questions without re-asking everything.
+- As an EPFL student, I want to see a list of all my previous conversation threads so I can quickly reopen one.
+- As an EPFL student, I want Euler to preserve both user messages and assistant responses so the context is fully restored.
+
+### Tasks
+- Store chat messages in Firestore (content, timestamp, sender type).
+- Implement a conversation history collection per authenticated or guest user.
+- Retrieve and display all stored messages when reopening the app.
+- Build a thread list showing previous conversation sessions.
+- Load full conversation context when selecting a past thread.
+- Ensure guest users have isolated, local-only chat history.
+- Write backend and frontend tests for chat persistence and retrieval.
