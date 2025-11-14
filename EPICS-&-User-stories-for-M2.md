@@ -19,7 +19,7 @@ Implement a hands-free interaction mode allowing users to record voice input, co
 - Write tests for STT/TTS behavior and UI transitions.
 
 
-# EPIC — Chat Core
+## EPIC — Chat Core
 
 ## Description
 Provide the main chat experience, including message sending, rendering user and assistant messages, and improving readability and usability of the conversation screen.
