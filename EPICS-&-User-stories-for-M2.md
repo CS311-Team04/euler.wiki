@@ -1,4 +1,4 @@
-## Epic 1 – As an EPFL student, I want to use Voice Mode to interact with Euler hands-free, so that I can speak naturally and still send and receive messages.
+## Epic 1 : As an EPFL student, I want to use Voice Mode to interact with Euler hands-free, so that I can speak naturally and still send and receive messages.
 
 ### User Stories : 
 
