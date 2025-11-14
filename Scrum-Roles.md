@@ -1,2 +1,5 @@
 - Sprint 1: SM = MELLAL Ziyad, PO = FARHAT Marc
 - Sprint 2: SM = HAFIZ Moncef, PO = MELLAL Ziyad 
+- Sprint 3 : SM = ZAIDI Yahya, PO = BABBAH Yassine
+- Sprint 4 : SM = AMMMOUTA Hamza, PO = 
+- Sprint 5 : SM = BABBAH Yassine, PO = HAFIZ Moncef
