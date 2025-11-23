@@ -122,4 +122,3 @@ Your backend:
 
 This is the cleanest if Apertus supports tools; it’s exactly what MCP would give you, just done via the LLM API instead of the MCP protocol.
 
-Yassine Babbah, S6
