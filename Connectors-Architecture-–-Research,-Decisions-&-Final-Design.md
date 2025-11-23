@@ -4,7 +4,7 @@ It explains our initial ideas (MCP, sandbox, external tools), why they were aban
 
 ***
 ## 1. Initial Research
-### 1.1 Goal of the “Connector” system
+
 We needed a way for the Euler app’s users to “connect” external services:
 - ED Discussion
 - Moodle 
