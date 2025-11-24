@@ -115,7 +115,7 @@ The model responds with either:
 
 Your backend:
 - sees “the model wants to call moodle_get_last_lecture”
-- calls your Firebase callable function that wraps Moodle (connectorsMoodle...)
+- calls your Firebase callable function that wraps Moodle REST API functions (connectorsMoodle...)
 - gets the data (lecture info)
 - sends it back to the model as a follow-up message (tool result)
 - asks the model “now answer the user using this result”
