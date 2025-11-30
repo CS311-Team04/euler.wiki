@@ -3,3 +3,6 @@
 - Sprint 3 : SM = ZAIDI Yahya, PO = BABBAH Yassine
 - Sprint 4 : SM = AMMMOUTA Hamza, PO = KASBANE Haytham
 - Sprint 5 : SM = BABBAH Yassine, PO = HAFIZ Moncef
+-
+- Sprint 7 : SM = KASBANE Haytam, PO = FARHAT Marc
+- Sprint 8 : SM = KASBANE Haytam, PO = BABBAH Yassine
