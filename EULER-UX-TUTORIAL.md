@@ -115,6 +115,7 @@ Once the prompt is sent, EULER prepares the Ed post for you. You can review it, 
 You can also ask EULER to **retrieve posts from Ed** instead of creating a new one.
 
 By using a prompt like *“check on Ed posts about the algebra final”*, EULER automatically fetches the **relevant Ed discussion threads** for the selected course.
+
 <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/d4214ffa-32e3-430d-ba6a-a9e6a2f14ae4" />
 
 EULER identifies:
