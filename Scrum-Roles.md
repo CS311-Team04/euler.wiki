@@ -1,9 +1,9 @@
 - Sprint 1: SM = MELLAL Ziyad, PO = FARHAT Marc
 - Sprint 2: SM = HAFIZ Moncef, PO = MELLAL Ziyad 
 - Sprint 3 : SM = ZAIDI Yahya, PO = BABBAH Yassine
-- Sprint 4 : SM = AMMMOUTA Hamza, PO = KASBANE Haytham
+- Sprint 4 : SM = AMMOUTA Hamza, PO = KASBANE Haytham
 - Sprint 5 : SM = BABBAH Yassine, PO = HAFIZ Moncef
--
+- Sprint 6 : SM = FARHAT Marc, PO = AMMOUTA Hamza
 - Sprint 7 : SM = KASBANE Haytam, PO = FARHAT Marc
 - Sprint 8 : SM = KASBANE Haytam, PO = BABBAH Yassine
 - Sprint 9 : SM = MELLAL ziyad
