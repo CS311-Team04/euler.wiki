@@ -85,7 +85,7 @@ Here, you are asked to log in to Moodle so that EULER can access your course-rel
 
 For testing purposes, you can use the following credentials:
 - **Username:** `test`
-- **Password:** `Eulerpassword1`
+- **Password:** `Eulerpassword2`
 
 Once authenticated, the Moodle connector will be enabled and EULER will be able to interact with your Moodle courses and resources.
 
