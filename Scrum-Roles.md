@@ -6,3 +6,5 @@
 -
 - Sprint 7 : SM = KASBANE Haytam, PO = FARHAT Marc
 - Sprint 8 : SM = KASBANE Haytam, PO = BABBAH Yassine
+- Sprint 9 : SM = MELLAL ziyad
+- Sprint 10 : SM = MELLAL ziyad, PO = BABBAH yassine
