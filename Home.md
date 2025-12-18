@@ -7,7 +7,8 @@ Welcome to the official Wiki of **Euler**, an EPFL student assistant that centra
 - [User Tutorial](./EULER-UX-TUTORIAL)
 - [Architecture Overview](./Architecture-Diagram-M3)
 - [Design (Figma)](./Figma)
-- [APK Releases](./APK-M2)
+- [APK Releases](./APK-M2) // TO CHANGE FOR M3 ONE
+
 
 ## Wiki Structure
 - **Getting Started**: project overview and user tutorial
